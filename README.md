@@ -118,4 +118,10 @@ The following includes key baselines and relevant literature. If you are interes
   volume={36},
   year={2024}
 }
+@article{qu2025can,
+  title={Can Prompt Difficulty be Online Predicted for Accelerating RL Finetuning of Reasoning Models?},
+  author={Qu, Yun and Wang, Qi and Mao, Yixiu and Hu, Vincent Tao and Ommer, Bj{\"o}rn and Ji, Xiangyang},
+  journal={arXiv preprint arXiv:2507.04632},
+  year={2025}
+}
 ```
