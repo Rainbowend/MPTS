@@ -10,6 +10,9 @@
 
 This repository implements the MPTS (Model Predictive Task Sampling) and baselines proposed in the paper [**"Model Predictive Task Sampling for Efficient and Robust Adaptation"**](https://arxiv.org/abs/2501.11039).
 
+> **📰 News (2026-05-01):** This work has been accepted in principle by *Nature Communications*.
+
+
 Framework of MPTS in Adaptation Learning:
 ![](./assets/mpts_overall_framework.png)
 ![](./assets/mpts_definition.png)
