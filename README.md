@@ -31,6 +31,21 @@ K-shot Sinusoid Regression Results (10 Runs):
 
 Get started with our [quickstart.ipynb](./quickstart.ipynb) notebook, which provides an interactive introduction to the MPTS approach using the sinusoid regression scenario.
 
+
+## 🔬 Follow-up Works
+
+MPTS and the predictive sampling paradigm have shown strong effectiveness across domains, significantly improving training efficiency for reasoning models, as well as efficiency and robustness in embodied reinforcement learning.
+
+#### 1. Advanced Version & Extension to Embodied RL
+
+- **PDTS** (Posterior and Diversity Synergized Task Sampling, ICML2025) — [Paper](https://arxiv.org/pdf/2504.19139) | [Code](https://github.com/thu-rllab/PDTS)
+
+#### 2. RL Post-Training for Large Reasoning Models
+
+- **MoPPS** (Model Predictive Prompt Selection, KDD2026) — [Paper](https://arxiv.org/pdf/2507.04632) | [Code](https://github.com/thu-rllab/MoPPS)  
+- **DPS** (Dynamics-Predictive Sampling, ICLR2026) — [Paper](https://arxiv.org/abs/2603.10887) | [Code](https://github.com/maoyixiu/DPS)  
+- **GPS** (Generalizable Predictive Prompt Selection, ICML2026) — [Paper](https://arxiv.org/pdf/2602.01970)
+
 ## 📝 Citation
 
 If you find this work useful for your research, please consider referring to our paper:
